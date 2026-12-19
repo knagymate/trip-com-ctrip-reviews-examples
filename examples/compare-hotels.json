@@ -1,0 +1,12 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.trip.com/hotels/shanghai-hotel-detail-346403/grand-hyatt-shanghai/"
+    },
+    {
+      "url": "https://www.trip.com/hotels/hong-kong-hotel-detail-436519/regal-airport-hotel/"
+    }
+  ],
+  "includeHotelInsights": true,
+  "maxReviews": 25
+}
